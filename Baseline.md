@@ -1,27 +1,42 @@
-# Baseline
+A comprehensive list of baseline features ordered by the month it was added to baseline. Extracted from the web-features repository maintained by the W3C WebDX Community Group. It can be difficult to always stay up to date. With this list catching up on older baseline features should be easier. Last updated on 2025-01-12, using the code at the bottom of the page.
 
-A comprehensive list of baseline features ordered by the month it was added to baseline. Extracted from the web-features repository maintained by the W3C WebDX Community Group. It can be difficult to always stay up to date. With this list catching up on older baseline features should be easier. Last updated on 2024-12-08, using the code at the bottom of the page.
+# 2024-12
 
-## 2024-10
+* `Page setup` css [caniuse](https://caniuse.com/css-paged-media)
+* `ruby-align` css 
+* `ruby-position` css 
+* `scrollbar-gutter` css 
+* `scrollbar-width` css 
+* `::target-text` css 
+* `Garbage collection` webassembly 
+* `Tail call optimization` webassembly 
+
+# 2024-10
 
 * `requestVideoFrameCallback()` api 
+* `Scroll to text fragment` html,api [caniuse](https://caniuse.com/url-scroll-to-text-fragment)
+* `text-wrap-mode` css 
+* `text-wrap: stable` css 
 * `Color management for WebGL` api 
 * `Color management for WebGL2` api 
 
-## 2024-09
+# 2024-09
 
 * `backdrop-filter` css [caniuse](https://caniuse.com/css-backdrop-filter)
 * `willReadFrequently` api 
 * `content-visibility` css,api [caniuse](https://caniuse.com/css-content-visibility)
 * `cookieEnabled` api 
 * `Mutually exclusive <details> elements` html,api 
+* `getHTML` api 
+* `HTTP/3`  [caniuse](https://caniuse.com/http3)
 * `Relative colors` css [caniuse](https://caniuse.com/css-relative-colors)
+* `Typed function references` webassembly 
 
-## 2024-08
+# 2024-08
 
 * `transition-behavior` css 
 
-## 2024-07
+# 2024-07
 
 * `Alt text for generated content` css 
 * `font-size-adjust` svg,css [caniuse](https://caniuse.com/font-size-adjust)
@@ -29,13 +44,13 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Registered custom properties` css,api 
 * `Resizable buffers` javascript 
 
-## 2024-06
+# 2024-06
 
 * `Async clipboard` api [caniuse](https://caniuse.com/async-clipboard)
 * `Gradient interpolation` css 
 * `Set methods` javascript 
 
-## 2024-05
+# 2024-05
 
 * `light-dark()` css 
 * `round(), mod(), and rem()` css 
@@ -43,14 +58,14 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `text-wrap: balance` css 
 * `zoom` css [caniuse](https://caniuse.com/css-zoom)
 
-## 2024-04
+# 2024-04
 
 * `align-content in block layouts` css 
 * `Intl.Segmenter` javascript 
 * `transform-box` css 
 * `Vertical form controls` css 
 
-## 2024-03
+# 2024-03
 
 * `AbortSignal.any()` api 
 * `Array grouping` javascript 
@@ -62,16 +77,16 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Extended constant expressions` webassembly 
 * `white-space-collapse` css 
 
-## 2024-02
+# 2024-02
 
 * `Declarative shadow DOM` html,api [caniuse](https://caniuse.com/declarative-shadow-dom)
 
-## 2024-01
+# 2024-01
 
 * `Array.fromAsync()` javascript 
 * `AVIF`  [caniuse](https://caniuse.com/avif)
 
-## 2023-12
+# 2023-12
 
 * `Canvas reset()` api 
 * `cap unit` css 
@@ -89,7 +104,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Storage access` http,html,api 
 * `URL.canParse()` api 
 
-## 2023-11
+# 2023-11
 
 * `Clip path boxes` css 
 * `lh unit` css 
@@ -97,14 +112,14 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `User activation` api 
 * `:user-valid and :user-invalid` css 
 
-## 2023-10
+# 2023-10
 
 * `ARIA attribute reflection` api 
 * `<search>` html 
 * `String isWellFormed() and toWellFormed()` javascript 
 * `Web authentication easy public key access` api 
 
-## 2023-09
+# 2023-09
 
 * `Clearing site data` http 
 * `contain-intrinsic-size` css 
@@ -119,23 +134,23 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Subgrid` css [caniuse](https://caniuse.com/css-subgrid)
 * `Update frequency media query` css 
 
-## 2023-08
+# 2023-08
 
 * `dirname` html,api 
 
-## 2023-07
+# 2023-07
 
 * `animation-composition` css 
 * `Array by copy` javascript 
 * `Two-value display property` css 
 
-## 2023-06
+# 2023-06
 
-* `calc() constants` css 
+* `calc() keywords` css 
 * `JavaScript modules in workers` javascript,api 
 * `window.print()` api 
 
-## 2023-05
+# 2023-05
 
 * `color()` css [caniuse](https://caniuse.com/css-color-function)
 * `color-mix()` css 
@@ -145,12 +160,12 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Oklab and Oklch` css 
 * `WebRTC SCTP information` api 
 
-## 2023-04
+# 2023-04
 
 * `Canvas createConicGradient()` api 
 * `Canvas roundRect()` api 
 
-## 2023-03
+# 2023-03
 
 * `Constructed stylesheets` api 
 * `Fetch metadata request headers` http 
@@ -162,6 +177,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Import maps` html [caniuse](https://caniuse.com/import-maps)
 * `Media query range syntax` css [caniuse](https://caniuse.com/css-media-range-syntax)
 * `messageerror` api 
+* `Notifications from service workers and installed apps`  [caniuse](https://caniuse.com/notifications)
 * `Offscreen canvas` api [caniuse](https://caniuse.com/offscreencanvas)
 * `Origin private file system` api 
 * `outline` css 
@@ -176,31 +192,31 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `sin(), cos(), tan(), asin(), acos(), atan(), and atan2()` css 
 * `Fixed-width SIMD` webassembly [caniuse](https://caniuse.com/wasm-simd)
 
-## 2023-02
+# 2023-02
 
 * `:autofill` css 
 * `color-gamut media query` css 
 * `Container queries` css,api [caniuse](https://caniuse.com/css-container-queries)
 
-## 2023-01
+# 2023-01
 
 * `MathML` mathml,css,api [caniuse](https://caniuse.com/mathml)
 
-## 2022-12
+# 2022-12
 
 * `Small, large, and dynamic viewport units` css [caniuse](https://caniuse.com/viewport-unit-variants)
 * `OES_draw_buffers_indexed WebGL extension` api 
 
-## 2022-11
+# 2022-11
 
 * `font-palette` css,api [caniuse](https://caniuse.com/css-font-palette)
 
-## 2022-10
+# 2022-10
 
 * `Grid animation` css 
 * `ic unit` css 
 
-## 2022-09
+# 2022-09
 
 * `Inline-size containment` css 
 * `Forced colors` css 
@@ -212,30 +228,26 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `resolution media query` css [caniuse](https://caniuse.com/css-media-resolution)
 * `text-align-last` css [caniuse](https://caniuse.com/css-text-align-last)
 
-## 2022-08
+# 2022-08
 
 * `Array findLast() and findLastIndex()` javascript 
 * `Individual transform properties` css 
 
-## 2022-07
+# 2022-07
 
 * `Style containment` css 
 
-## 2022-06
-
-* `Streams` api [caniuse](https://caniuse.com/streams)
-
-## 2022-05
+# 2022-05
 
 * `dynamic-range media query` css 
 * `prefers-contrast media query` css 
 * `Exception handling` webassembly 
 
-## 2022-04
+# 2022-04
 
 * `HWB` css 
 
-## 2022-03
+# 2022-03
 
 * `appearance` css 
 * `Array at()` javascript 
@@ -258,50 +270,54 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `3D transforms` css [caniuse](https://caniuse.com/transforms3d)
 * `Locks` api 
 
-## 2022-02
+# 2022-02
 
 * `color-scheme` html,css 
 
-## 2022-01
+# 2022-01
 
 * `font-synthesis` css 
 
-## 2021-12
+# 2021-12
 
+* `Contenteditable` html,api [caniuse](https://caniuse.com/contenteditable)
 * `SharedArrayBuffer and Atomics` javascript [caniuse](https://caniuse.com/sharedarraybuffer)
 * `Threads and atomics` webassembly [caniuse](https://caniuse.com/wasm-threads)
 
-## 2021-11
+# 2021-11
 
+* `Enterkeyhint` html,api 
 * `fit-content` css 
 * `Reference types` webassembly [caniuse](https://caniuse.com/wasm-reference-types)
 
-## 2021-10
+# 2021-10
 
 * `image-rendering` css [caniuse](https://caniuse.com/css-crisp-edges)
 * `Navigation timing` api 
 * `Bulk memory operations` webassembly [caniuse](https://caniuse.com/wasm-bulk-memory)
 * `Non-trapping float-to-int conversion` webassembly [caniuse](https://caniuse.com/wasm-nontrapping-fptoint)
 
-## 2021-09
+# 2021-09
 
 * `aspect-ratio` html,css 
 * `BigInt64Array` javascript 
 * `Error cause` javascript 
 * `EXT_color_buffer_float WebGL extension` api 
 * `System font` css [caniuse](https://caniuse.com/font-family-system-ui)
+* `IndexedDB` api [caniuse](https://caniuse.com/indexeddb,indexeddb2)
 * `Logical properties` css [caniuse](https://caniuse.com/css-logical-props)
 * `Referrer policy` http,html,api [caniuse](https://caniuse.com/referrer-policy)
+* `Top-level await` javascript 
 * `Web authentication` http,html,api [caniuse](https://caniuse.com/webauthn)
 * `WEBGL_color_buffer_float WebGL extension` api 
 * `WebGL2` api [caniuse](https://caniuse.com/webgl2)
 
-## 2021-08
+# 2021-08
 
 * `tab-size` css [caniuse](https://caniuse.com/css3-tabsize)
 * `Visual viewport API` api 
 
-## 2021-04
+# 2021-04
 
 * `AudioWorklet` api 
 * `::file-selector-button` css 
@@ -317,73 +333,79 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Weak references` javascript 
 * `Web Audio` api [caniuse](https://caniuse.com/audio-api)
 
-## 2021-01
+# 2021-01
 
 * `clip-path` svg,css,api 
 * `:is()` css [caniuse](https://caniuse.com/css-matches-pseudo)
+* `<link rel="preload">` html [caniuse](https://caniuse.com/link-rel-preload)
 * `:not()` css [caniuse](https://caniuse.com/css-not-sel-list)
 * `:where()` css 
 
-## 2020-11
+# 2020-11
 
 * `Conic gradients` css [caniuse](https://caniuse.com/css-conic-gradients)
 * `Text underline position` css 
 
-## 2020-10
+# 2020-10
 
 * `Multi-value` webassembly [caniuse](https://caniuse.com/wasm-multi-value)
 
-## 2020-09
+# 2020-09
 
 * `BigInt` javascript [caniuse](https://caniuse.com/bigint)
 * `EXT_color_buffer_half_float WebGL extension` api 
 * `Intl.Locale` javascript 
 * `Intl.RelativeTimeFormat` javascript 
+* `Logical assignments` javascript 
+* `Nullish coalescing` javascript 
 * `Promise.any()` javascript 
+* `Scroll methods on elements` api [caniuse](https://caniuse.com/element-scroll-methods)
 * `scrollIntoView()` api [caniuse](https://caniuse.com/scrollintoview)
 * `steps() easing` css 
 * `text-orientation` css [caniuse](https://caniuse.com/css-text-orientation)
 * `WEBGL_debug_shaders WebGL extension` api 
 * `WebP`  [caniuse](https://caniuse.com/webp)
 
-## 2020-08
+# 2020-08
 
 * `String replaceAll()` javascript 
 
-## 2020-07
+# 2020-07
 
-* `background-size` css 
 * `column-span` css 
-* `display: table` css [caniuse](https://caniuse.com/css-table)
-* `dominant-baseline` css 
 * `line-break` css 
 * `min(), max(), and clamp()` css 
-* `Opacity (SVG)` svg,css 
+* `Numeric separators` javascript 
 * `Pointer Events` api [caniuse](https://caniuse.com/pointer)
 * `Promise.allSettled()` javascript 
 * `:read-only and :read-write` css [caniuse](https://caniuse.com/css-read-only-write)
+* `Resize observer` api [caniuse](https://caniuse.com/resizeobserver)
 * `revert` css [caniuse](https://caniuse.com/css-revert-value)
 * `Shadow parts` html,css,api 
 
-## 2020-04
+# 2020-04
 
 * `image-orientation` css [caniuse](https://caniuse.com/css-image-orientation)
 
-## 2020-03
+# 2020-03
 
 * `font-optical-sizing` css 
+* `Hashbang comments` javascript 
 * `Q unit` css 
 * `Web animations` api [caniuse](https://caniuse.com/web-animation)
 
-## ≤2020-03
+# ≤2020-03
 
+* `display: table` css [caniuse](https://caniuse.com/css-table)
+* `dominant-baseline` css 
+* `Opacity (SVG)` svg,css 
 * `Import and export of mutable globals` webassembly [caniuse](https://caniuse.com/wasm-mutable-globals)
 
-## 2020-02
+# 2020-02
 
 * `EXT_sRGB WebGL extension` api 
 
-## 2020-01
+# 2020-01
 
 * `all` css [caniuse](https://caniuse.com/css-all)
 * `Array flat() and flatMap()` javascript [caniuse](https://caniuse.com/array-flat)
@@ -400,10 +422,13 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `CSS.escape()` api 
 * `CSS.supports()` api [caniuse](https://caniuse.com/css-supports-api)
 * `:default` css [caniuse](https://caniuse.com/css-default-pseudo)
+* `Destructuring` javascript 
 * `<details>` html,api [caniuse](https://caniuse.com/details)
 * `display: flow-root` css [caniuse](https://caniuse.com/flow-root)
+* `DOM Geometry` api 
 * `document.elementFromPoint() and document.elementsFromPoint()` api [caniuse](https://caniuse.com/element-from-point)
 * `<embed>` html,api 
+* `File API` api [caniuse](https://caniuse.com/fileapi)
 * `:focus-within` css [caniuse](https://caniuse.com/css-focus-within)
 * `font-display` css [caniuse](https://caniuse.com/css-font-rendering-controls)
 * `font-kerning` css 
@@ -412,6 +437,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `font-variant-east-asian` css 
 * `font-variant-ligatures` css 
 * `font-variant-numeric` css [caniuse](https://caniuse.com/font-variant-numeric)
+* `globalThis` javascript 
 * `Host` css 
 * `HSL` css [caniuse](https://caniuse.com/css3-colors)
 * `srcdoc` html,api [caniuse](https://caniuse.com/iframe-srcdoc)
@@ -419,6 +445,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Input events` api [caniuse](https://caniuse.com/input-event)
 * `isolation` css 
 * `Layout direction override` css 
+* `<link rel="preconnect">` html 
 * `Link selectors` css [caniuse](https://caniuse.com/css-any-link)
 * `mask-type` css 
 * `min-content and max-content` css 
@@ -426,6 +453,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Mixed content handling` http 
 * `object-fit` css [caniuse](https://caniuse.com/object-fit)
 * `object-position` css 
+* `Optional catch binding` javascript 
 * `::placeholder` css [caniuse](https://caniuse.com/css-placeholder)
 * `:placeholder-shown` css [caniuse](https://caniuse.com/css-placeholder-shown)
 * `prefers-color-scheme media query` http,css 
@@ -440,10 +468,12 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `shapes` css [caniuse](https://caniuse.com/css-shapes)
 * `<slot>` html,css,api 
 * `SMIL SVG animations` svg,api [caniuse](https://caniuse.com/svg-smil)
+* `Spread syntax` javascript 
 * `Stable array sort` javascript 
 * `String matchAll()` javascript 
 * `String trimStart() and trimEnd()` javascript 
 * `SVG` svg,css,api [caniuse](https://caniuse.com/svg)
+* `Template literals` javascript 
 * `Text encoding and decoding` api [caniuse](https://caniuse.com/textencoder)
 * `WEBGL_compressed_texture_astc WebGL extension` api 
 * `WebRTC` api [caniuse](https://caniuse.com/rtcpeerconnection)
@@ -451,11 +481,12 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `WebVTT cue settings` css,api 
 * `will-change` css [caniuse](https://caniuse.com/will-change)
 
-## ≤2020-01
+# ≤2020-01
 
+* `<link rel="dns-prefetch">` html [caniuse](https://caniuse.com/link-rel-dns-prefetch)
 * `Sourcemap header` http 
 
-## 2019-09
+# 2019-09
 
 * `download` svg,html,api [caniuse](https://caniuse.com/download)
 * `Intl.PluralRules` javascript 
@@ -463,39 +494,39 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Sticky positioning` css [caniuse](https://caniuse.com/css-sticky)
 * `touch-action` css [caniuse](https://caniuse.com/css-touch-action)
 
-## 2019-03
+# 2019-03
 
 * `Abortable fetch` api 
 * `AbortController and AbortSignal` api [caniuse](https://caniuse.com/abortcontroller)
 * `Intersection observer` api [caniuse](https://caniuse.com/intersectionobserver)
 
-## 2018-12
+# 2018-12
 
 * `Constraint validation API` api [caniuse](https://caniuse.com/constraint-validation)
 * `Interaction media queries` css [caniuse](https://caniuse.com/css-media-interaction)
 
-## 2018-10
+# 2018-10
 
 * `overflow-wrap` css [caniuse](https://caniuse.com/wordwrap)
 * `Promise finally()` javascript [caniuse](https://caniuse.com/promise-finally)
 * `resolution media query (compatibility prefixes)` css 
 * `tabindex` html,api [caniuse](https://caniuse.com/tabindex-attr)
 
-## ≤2018-10
+# ≤2018-10
 
 * `<output>` html,api 
 
-## 2018-09
+# 2018-09
 
 * `font-variation-settings` css [caniuse](https://caniuse.com/variable-fonts)
 * `Speech synthesis` api [caniuse](https://caniuse.com/speech-synthesis)
 
-## 2018-05
+# 2018-05
 
 * `Array iterators` javascript 
-* `JavaScript modules` javascript,html [caniuse](https://caniuse.com/es6-module)
+* `JavaScript modules` svg,javascript,html [caniuse](https://caniuse.com/es6-module)
 
-## 2018-04
+# 2018-04
 
 * `Beacons` api 
 * `EXT_blend_minmax WebGL extension` api 
@@ -504,7 +535,11 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Upgrade insecure requests` http 
 * `WEBGL_lose_context WebGL extension` api 
 
-## 2017-10
+# 2017-11
+
+* `Spellcheck` html,api 
+
+# 2017-10
 
 * `<data>` html,api 
 * `Grid` css [caniuse](https://caniuse.com/css-grid)
@@ -512,7 +547,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Viewport units` css [caniuse](https://caniuse.com/viewport-units)
 * `WebAssembly` webassembly [caniuse](https://caniuse.com/wasm)
 
-## 2017-09
+# 2017-09
 
 * `Brotli compression` http [caniuse](https://caniuse.com/brotli)
 * `font-stretch` svg,css [caniuse](https://caniuse.com/css-font-stretch)
@@ -520,7 +555,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Media capture` api [caniuse](https://caniuse.com/stream)
 * `Resource timing (initial support)` api [caniuse](https://caniuse.com/resource-timing)
 
-## 2017-04
+# 2017-04
 
 * `Async functions` javascript [caniuse](https://caniuse.com/async-functions)
 * `Composition events` api 
@@ -531,22 +566,24 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Text stroke and fill  (compatibility prefixes)` css [caniuse](https://caniuse.com/text-stroke)
 * `WEBGL_debug_renderer_info WebGL extension` api 
 
-## 2017-03
+# 2017-03
 
 * `Clipboard events` api 
 * `column-fill` css 
+* `Exponentiation operator` javascript 
 * `Fetch` api [caniuse](https://caniuse.com/fetch)
+* `Gamepad` html,api [caniuse](https://caniuse.com/gamepad)
 * `<input type="range">` html [caniuse](https://caniuse.com/input-range)
 * `Multi-column layout` css 
 * `Selection` api [caniuse](https://caniuse.com/selection-api)
 * `srcset and sizes` html,api [caniuse](https://caniuse.com/srcset)
 * `writing-mode` svg,css [caniuse](https://caniuse.com/css-writing-mode)
 
-## 2017-02
+# 2017-02
 
 * `Border images` css [caniuse](https://caniuse.com/border-image)
 
-## 2016-09
+# 2016-09
 
 * `Array copyWithin()` javascript 
 * `Array fill()` javascript 
@@ -558,35 +595,36 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `filter` css [caniuse](https://caniuse.com/css-filters)
 * `@font-face` css,api [caniuse](https://caniuse.com/fontface,font-unicode-range)
 * `Generators` javascript [caniuse](https://caniuse.com/es6-generators)
+* `Let and const` javascript [caniuse](https://caniuse.com/let,const)
 * `Proxy and Reflect` javascript [caniuse](https://caniuse.com/proxy)
 * `String normalize()` javascript 
 * `@supports (compatibility prefix)` css 
 * `Typed array iteration methods` javascript 
 * `Typed array iterators` javascript 
 
-## 2016-08
+# 2016-08
 
 * `Content Security Policy (CSP)` http,html,api [caniuse](https://caniuse.com/contentsecuritypolicy,contentsecuritypolicy2)
 * `OES_texture_half_float WebGL extension` api 
 
-## 2016-06
+# 2016-06
 
 * `ANGLE_instanced_arrays WebGL extension` api 
 * `EXT_texture_filter_anisotropic WebGL extension` api 
 
-## 2016-03
+# 2016-03
 
 * `Classes` javascript [caniuse](https://caniuse.com/es6-class)
 * `DOMParser` api 
 * `<picture>` html,api [caniuse](https://caniuse.com/picture)
 * `unset` css [caniuse](https://caniuse.com/css-unset-value)
 
-## 2015-11
+# 2015-11
 
 * `initial` css [caniuse](https://caniuse.com/css-initial-value)
 * `<template>` html,api [caniuse](https://caniuse.com/template)
 
-## 2015-09
+# 2015-09
 
 * `Animations` css,api [caniuse](https://caniuse.com/css-animation)
 * `Channel messaging` api [caniuse](https://caniuse.com/channel-messaging)
@@ -603,14 +641,16 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Symbol` javascript 
 * `2D transforms` css [caniuse](https://caniuse.com/transforms2d)
 * `Transitions` css,api [caniuse](https://caniuse.com/css-transitions)
+* `Unicode point escapes` javascript 
 * `WeakSet` javascript 
 * `word-break` css [caniuse](https://caniuse.com/word-break)
 
-## 2015-07
+# 2015-07
 
 * `<a>` html,api 
 * `<abbr>` html 
 * `Absolute positioning` css 
+* `Accesskey` html,api 
 * `<address>` html 
 * `Alerts` api 
 * `Array (initial support)` javascript 
@@ -629,10 +669,12 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `background-image` css 
 * `background-origin` css 
 * `background-position` css [caniuse](https://caniuse.com/css-background-offsets,background-position-x-y)
+* `background-size` css 
 * `<base>` html,api 
 * `Base64 encoding and decoding` api [caniuse](https://caniuse.com/atob-btoa)
 * `<bdo>` html 
 * `::before and ::after` css [caniuse](https://caniuse.com/css-gencontent)
+* `Beforeunload` api 
 * `<blockquote>` html 
 * `<body>` html,api 
 * `border-radius` css [caniuse](https://caniuse.com/border-radius)
@@ -645,6 +687,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `<canvas>` html,api 
 * `2D canvas` api 
 * `ch unit` css 
+* `Change event` api 
 * `@charset` css 
 * `<cite>` html 
 * `<code>` html 
@@ -678,6 +721,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `::first-line` css [caniuse](https://caniuse.com/css-first-line)
 * `Fixed positioning` css 
 * `float and clear` css 
+* `Focus events` api 
 * `font-family` svg,css 
 * `Font shorthand` css 
 * `font-size` svg,css 
@@ -729,6 +773,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Keyboard events` api 
 * `<label>` html,api 
 * `:lang()` css 
+* `Lang` html,api 
 * `Language` api 
 * `letter-spacing` svg,css [caniuse](https://caniuse.com/css-letter-spacing)
 * `line-height` css 
@@ -741,6 +786,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `Map (initial support)` javascript 
 * `margin` css 
 * `<mark>` html 
+* `matchMedia` api [caniuse](https://caniuse.com/matchmedia)
 * `Media queries` css [caniuse](https://caniuse.com/css-mediaqueries)
 * `<menu>` html,api 
 * `<meta>` html,api 
@@ -782,6 +828,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `<ruby>` html [caniuse](https://caniuse.com/ruby)
 * `<s>` html 
 * `<samp>` html 
+* `Screen` api 
 * `<script> and <noscript>` html,api 
 * `<input type="search">` html [caniuse](https://caniuse.com/input-search)
 * `<section>` html 
@@ -797,6 +844,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `String (initial support)` javascript 
 * `<strong>` html 
 * `<style>` html,api 
+* `style (attribute)` html 
 * `<sub> and <sup>` html 
 * `SVG filters` svg,css,api [caniuse](https://caniuse.com/svg-filters)
 * `System colors` css 
@@ -811,6 +859,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `text-transform` css 
 * `<textarea>` html,api 
 * `<title>` html,api 
+* `Title` html,api 
 * `Typed arrays (initial support)` javascript [caniuse](https://caniuse.com/typedarrays)
 * `<u>` html 
 * `URL` api [caniuse](https://caniuse.com/url)
@@ -837,7 +886,7 @@ A comprehensive list of baseline features ordered by the month it was added to b
 * `XSLT` api 
 * `z-index` css 
 
-## Extraction Method
+# Extraction Method
 
 ```js
 import { features } from 'web-features'
